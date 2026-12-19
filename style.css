@@ -16,7 +16,7 @@ body {
 .calculator {
     width: 100%;
     max-width: 350px;
-    background: #222;
+    background: rgba(128, 128, 128, 0.93);
     padding: 20px;
     border-radius: 15px;
 }
@@ -57,17 +57,16 @@ button:active {
 }
 
 .operator {
-    background: #f5a623;
+    background: #23f5dd;
     color: white;
 }
 
 .clear {
-    background: #e74c3c;
+    background: #3ce778;
     color: white;
 }
-
 .equal {
-    background: #27ae60;
+    background: #5427ae;
     color: white;
     grid-column: span 4;
 }
